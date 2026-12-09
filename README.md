@@ -7,6 +7,14 @@ When I used AI, it was generally for semantic/syntactical ignorance, I.e. I had 
 I also left some of the comments from that in the code since there was no reason to change them
 That means there are some lines/segments that will obviously scream AI
 
+The included scripts are some but not all of what the game runs on. Some are larger than others and of course as the application reader you can choose where to look 
+and where to start/stop reading once you've made a determination
+
+I think I would recommend just looking at the egg ui script combo
+
 The game itself is clearly unfinished and was used as a workspace/amateur project so I could begin learning Luau 
 
 In order to play you just mine the ore that is spawned, and sell it at the areas. Very simple sim style
+
+
+Are these the greatest lines of luau ever written? No. But I think they should be sufficient for the current intents and purposes.
